@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Lista de Tarefas</h1>
+
+      <form class="form" onsubmit="adicionar(event)">
+        <label for="titulo">Título:</label>
+        <input
+          type="text"
+          id="titulo"
+          placeholder="Título da tarefa"
+          required
+        />
+        <label for="descricao">Descrição:</label>
+        <input
+          type="text"
+          id="descricao"
+          placeholder="Descrição da tarefa"
+          required
+        />
+        <div class="btn-div">
+          <button type="submit">Adicionar</button>
+        </div>
+      </form>
+    </div>
+
+    <div class="tarefas-div">
+      <h2>Tarefas</h2>
+      <div class="filtro">
+        <h3>Filtrar por:</h3>
+
+        <button
+          class="todos btn-border-black"
+          onclick="filtrarPorStatus('todos')"
+        >
+          Todos
+        </button>
+        <button
+          class="pendente btn-border-black"
+          onclick="filtrarPorStatus('pendente')"
+        >
+          Pendentes
+        </button>
+        <button
+          class="concluida btn-border-black"
+          onclick="filtrarPorStatus('concluida')"
+        >
+          Concluídas
+        </button>
+      </div>
+      <ul id="lista"></ul>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

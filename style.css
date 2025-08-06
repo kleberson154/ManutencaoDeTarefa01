@@ -1,0 +1,165 @@
+:root {
+  --cor-fundo: #2c3e50;
+  --cor-texto: #fff;
+  --cor-form: #3498db;
+  --cor-button: #2ecc71;
+  --cor-borda: #fff;
+  --cor-borda-focus: #000;
+  --cor-pendente: #f1c40f;
+  --cor-excluir: #e74c3c;
+  --cor-todos: #fff;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow-x: hidden;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--cor-form);
+  padding: 20px;
+  margin-top: 5rem;
+  border-radius: 10px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-top: 0.5rem;
+}
+
+input {
+  border: none;
+  border-radius: 5px;
+  height: 2rem;
+  margin-top: 0.5rem;
+}
+
+.btn-div {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+button {
+  margin-top: 1rem;
+  width: 7rem;
+  height: 2rem;
+  background-color: var(--cor-button);
+  border: 2px solid var(--cor-button);
+  border-radius: 10px;
+}
+
+button:hover {
+  opacity: 0.8;
+  cursor: pointer;
+}
+
+.tarefas-div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: max-content;
+}
+
+ul {
+  width: 100%;
+  padding: 0;
+}
+
+.cardTarefa {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  margin-bottom: 8px;
+  background-color: var(--cor-form);
+  border-radius: 10px;
+}
+
+.btn-concluir {
+  margin: 0 0 0 10px;
+  width: 7rem;
+  height: 2rem;
+  background-color: var(--cor-button);
+  border: 2px solid var(--cor-button);
+  border-radius: 10px;
+}
+
+.pendente {
+  background-color: var(--cor-pendente);
+  padding: 5px;
+  margin: 0 0 0 10px;
+  border-radius: 5px;
+}
+
+.concluida {
+  background-color: var(--cor-button);
+  padding: 5px;
+  margin: 0 0 0 10px;
+  border-radius: 5px;
+}
+
+.btn-excluir {
+  background-color: var(--cor-excluir);
+  border: 2px solid var(--cor-excluir);
+  border-radius: 10px;
+  padding: 5px 10px;
+  margin: 0 0 0 10px;
+}
+
+.btn-excluir:hover {
+  opacity: 0.8;
+  cursor: pointer;
+}
+
+.filtro {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.todos {
+  background-color: var(--cor-todos);
+  color: var(--cor-borda-focus);
+  padding: 5px;
+  margin: 0 0 0 10px;
+  border-radius: 5px;
+}
+
+.btn-border-black {
+  border: 2px solid black;
+}
+
+@media (max-width: 600px) {
+  .tarefas-div {
+    padding: 0 10px;
+  }
+
+  .cardTarefa {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .btn-concluir {
+    width: 100%;
+    margin: 10px 0 0 0;
+  }
+}
